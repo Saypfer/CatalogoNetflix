@@ -34,9 +34,9 @@ app.get("/", (req, res) => {
 });
 
 
-require("./app/routes/estudiante.routes.js")(app);
-require("./app/routes/libro.routes.js")(app);
-require("./app/routes/prestamo.routes.js")(app);
+
+require("./app/routes/pelicula.routes.js")(app);
+
 
 
 // set port, listen for requests

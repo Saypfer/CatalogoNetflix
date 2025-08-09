@@ -37,17 +37,7 @@ db.sequelize = sequelize;
 
 // Importamos el modelo de cliente desde la carpeta 'models' y lo registramos en el objeto `db`
 // Le pasamos la instancia de conexión `sequelize` y la clase `Sequelize` como argumentos
-db.estudiante = require("./estudiante.model.js")(sequelize, Sequelize);
-db.prestamo = require("./prestamo.model.js")(sequelize, Sequelize);
-db.libro = require("./libro.model.js")(sequelize, Sequelize);
-
-// Relaciones:
-// Relaciones
-db.libro.hasMany(db.prestamo, { foreignKey: 'libroId' });
-db.estudiante.hasMany(db.prestamo, { foreignKey: 'estudianteId' });
-db.prestamo.belongsTo(db.libro, { foreignKey: 'libroId' });
-db.prestamo.belongsTo(db.estudiante, { foreignKey: 'estudianteId' });
-
+db.pelicula = require("./pelicula.model.js")(sequelize, Sequelize);
 
 
 
